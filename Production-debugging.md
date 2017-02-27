@@ -23,7 +23,7 @@
  2. **Exceptions** -> Add -> CLR 4 Exception -> System.Exception
  3. **Action type** -> Mini Dump
  4. **Save, close and confirm rule** -> note folder where *.dmp files are stored
-3. Open the first *.dmp in **VS** -> **Debug with Managed only** -> **Break**
-4. Open second *.dmp in **VS** -> note **Heap Information** in **Dump Summary**
+3. Open the first \*.dmp in **VS** -> **Debug with Managed only** -> **Break**
+4. Open second \*.dmp in **VS** -> note **Heap Information** in **Dump Summary**
 
 
