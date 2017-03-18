@@ -16,7 +16,7 @@
 3. Switch to report view -> take note private bytes
 
 ## System crash
-###DebugDiag
+### DebugDiag
 1. Download https://www.microsoft.com/en-us/download/details.aspx?id=49924
 2. Open **DebugDiag** and **Create rule**
  1. **Crash rule** -> IIS Web App Pool -> choose app pool
