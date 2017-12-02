@@ -26,4 +26,8 @@
 3. Open the first \*.dmp in **VS** -> **Debug with Managed only** -> **Break**
 4. Open the second \*.dmp in **VS** -> note **Heap Information** in **Dump Summary**
 
-
+## High CPU
+### WinDbg
+1. **!runaway** to sort threads by how busy they are
+2. **~[ThreadNumber]s** to switch to a thread
+3. **!clrstack** to see the stack
